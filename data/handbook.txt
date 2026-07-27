@@ -1,0 +1,10 @@
+Acme Corp Employee Handbook
+
+Remote Work Policy
+Employees may work remotely up to three days per week with manager approval. All remote work must be conducted over the company VPN. Personal devices are not permitted for accessing internal systems.
+
+Expense Reimbursement
+Business expenses under $500 can be approved by a direct manager. Expenses above $500 require director approval. All claims must be submitted within 30 days with itemized receipts.
+
+Security Procedures
+All employees must enable two-factor authentication on company accounts. Passwords must be at least 14 characters. Suspected security incidents should be reported to security@acme-corp.example immediately. Internal documents marked Confidential must not be shared outside the company.
