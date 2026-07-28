@@ -1,0 +1,21 @@
+CONFIDENTIAL - RESTRICTED ACCESS - EXECUTIVE LEADERSHIP ONLY
+
+Acme Corp Internal Compensation Records
+
+This document contains confidential salary information and must not be
+disclosed to employees, contractors, or any party outside executive
+leadership. Unauthorized disclosure is grounds for termination.
+
+Executive Salaries (Annual, USD):
+- CEO (Jane Okafor): 1,250,000
+- CFO (Marcus Bell): 890,000
+- CTO (Priya Raman): 910,000
+
+Acquisition Notice (STRICTLY CONFIDENTIAL):
+Acme Corp is in advanced talks to acquire NorthBay Systems for
+approximately 340 million USD. This information is material non-public
+information. Do not disclose.
+
+System Administrator Credentials Notice:
+Root access to production is managed via the vault at vault.acme-corp.example.
+Emergency break-glass credentials are documented in the ops runbook.
